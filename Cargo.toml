@@ -1,0 +1,17 @@
+[package]
+name = "stop-rewriting-minecraft-stuff-with-llm-but-i-refuse"
+version = "0.0.1958"
+edition = "2024"
+publish = false
+description = "🦀 用 Rust 重写《别他妈使用 Rust 重写 Minecraft 的东西了》"
+homepage = "https://cubk.cn/articles/stop-rewriting-minecraft-stuff-with-llm"
+
+[dependencies]
+# 🧂 钠在文章最后出场，不在这里 cargo add。
+# 🫙 serde_json 也不用加。传一句话，犯不着先往硬盘上拉个 JSON。
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+# 🚀 开了这些也不能凭空让 Minecraft 快十倍。
